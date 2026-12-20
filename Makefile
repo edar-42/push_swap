@@ -6,7 +6,7 @@
 #    By: edtintur <edtintur@student.42lehavre.      +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/18 17:11:39 by edtintur          #+#    #+#              #
-#    Updated: 2026/12/20 14:01:11 by edtintur         ###   ########.fr        #
+#    Updated: 2026/12/20 20:18:30 by edtintur         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -18,6 +18,8 @@ SRCS =	main.c			\
 		ops_reverse.c	\
 		print_op.c		\
 		parsing.c		\
+		error.c			\
+		flags.c			\
 
 NAME = push_swap
 

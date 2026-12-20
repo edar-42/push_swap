@@ -6,7 +6,7 @@
 /*   By: edtintur <edtintur@student.42lehavre.      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 15:32:04 by edtintur          #+#    #+#             */
-/*   Updated: 2026/12/20 13:02:07 by edtintur         ###   ########.fr       */
+/*   Updated: 2026/12/20 19:34:02 by edtintur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,8 +14,8 @@
 
 void	reverse_rotate(t_node **stack)
 {
-	t_node *last;
-	t_node *before_last;
+	t_node	*last;
+	t_node	*before_last;
 
 	if (!(*stack) || !(*stack)->next)
 		return ;

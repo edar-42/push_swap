@@ -6,7 +6,7 @@
 /*   By: edtintur <edtintur@student.42lehavre.      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:59:48 by edtintur          #+#    #+#             */
-/*   Updated: 2026/12/20 13:03:07 by edtintur         ###   ########.fr       */
+/*   Updated: 2026/12/20 19:34:08 by edtintur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,9 +15,9 @@
 void	rotate(t_node **stack)
 {
 	t_node	*first;
-	t_node *last;
+	t_node	*last;
 
-	if ((!stack) || !(*stack)->next)
+	if (!(*stack) || !(*stack)->next)
 		return ;
 	first = *stack;
 	last = stack_last(*stack);

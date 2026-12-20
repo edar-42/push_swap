@@ -6,7 +6,7 @@
 /*   By: edtintur <edtintur@student.42lehavre.      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 17:22:33 by edtintur          #+#    #+#             */
-/*   Updated: 2026/12/20 14:00:55 by edtintur         ###   ########.fr       */
+/*   Updated: 2026/12/20 20:18:08 by edtintur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,5 +49,15 @@ void	rrr(t_node **a, t_node **b);
 
 int	print_op(char *op, int action);
 int	is_valid_number(char *str);
+int	parse_flags(char *argv[], int *strategy, int *bench);
+
+void	free_split(char **words);
+void	free_stack(t_node **stack);
+void	error_exit(t_node **stack, char **words);
+
+long	ft_atol(const char *nptr);
+int	has_duplicate(t_node *stack, int n);
+void	add_words(t_node **a, char **words);
+void	parse_args(t_node **a, char *argv[], int start);
 
 #endif

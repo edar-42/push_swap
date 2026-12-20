@@ -6,7 +6,7 @@
 /*   By: edtintur <edtintur@student.42lehavre.      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 14:00:13 by edtintur          #+#    #+#             */
-/*   Updated: 2026/12/20 17:44:44 by edtintur         ###   ########.fr       */
+/*   Updated: 2026/12/20 19:33:18 by edtintur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -85,14 +85,22 @@ void	add_words(t_node **a, char **words)
 		isnull = stack_new(isint);
 		if (!isnull)
 			error_exit(a, words);
+		stack_add_back(a, isnull);
 		i++;
 	}
 }
 
 void	parse_args(t_node **a, char *argv[], int start)
 {
+	char	**words;
+
 	while (argv[start])
 	{
-		ft_split()
+		words = ft_split(argv[start], ' ');
+		if (!words || words[0] == NULL)
+			error_exit(a, words);
+		add_words(a, words);
+		free_split(words);
+		start++;
 	}
 }
