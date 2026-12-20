@@ -6,7 +6,7 @@
 /*   By: edtintur <edtintur@student.42lehavre.      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 09:57:59 by edtintur          #+#    #+#             */
-/*   Updated: 2026/12/20 13:04:44 by edtintur         ###   ########.fr       */
+/*   Updated: 2026/12/20 20:48:16 by edtintur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,4 +44,3 @@ void	ss(t_node **a, t_node **b)
 	swap(b);
 	print_op("ss", 0);
 }
-

@@ -6,7 +6,7 @@
 /*   By: edtintur <edtintur@student.42lehavre.      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 15:32:04 by edtintur          #+#    #+#             */
-/*   Updated: 2026/12/20 19:34:02 by edtintur         ###   ########.fr       */
+/*   Updated: 2026/12/20 20:47:31 by edtintur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,7 +38,6 @@ void	rrb(t_node **b)
 {
 	reverse_rotate(b);
 	print_op("rrb", 0);
-
 }
 
 void	rrr(t_node **a, t_node **b)
@@ -46,5 +45,4 @@ void	rrr(t_node **a, t_node **b)
 	reverse_rotate(a);
 	reverse_rotate(b);
 	print_op("rrr", 0);
-
 }
