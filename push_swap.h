@@ -6,7 +6,7 @@
 /*   By: edtintur <edtintur@student.42lehavre.      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 17:22:33 by edtintur          #+#    #+#             */
-/*   Updated: 2026/11/26 17:27:53 by edtintur         ###   ########.fr       */
+/*   Updated: 2026/12/20 14:00:55 by edtintur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 
 # include <unistd.h>
 # include <stdlib.h>
-# include "Libft/libft.h"
+# include "ft_printf/ft_printf.h"
 
 typedef struct s_node
 {
@@ -23,5 +23,31 @@ typedef struct s_node
 	int				index;
 	struct s_node	*next;
 }	t_node;
+
+t_node	*stack_new(int value);
+void	stack_add_back(t_node **stack, t_node *new);
+t_node	*stack_last(t_node *stack);
+
+void	swap(t_node **stack);
+void	sa(t_node **a);
+void	sb(t_node **b);
+void	ss(t_node **a, t_node **b);
+
+void	push(t_node **src, t_node **dst);
+void	pa(t_node **a, t_node **b);
+void	pb(t_node **a, t_node **b);
+
+void	rotate(t_node **stack);
+void	ra(t_node **a);
+void	rb(t_node **b);
+void	rr(t_node **a, t_node **b);
+
+void	reverse_rotate(t_node **stack);
+void	rra(t_node **a);
+void	rrb(t_node **b);
+void	rrr(t_node **a, t_node **b);
+
+int	print_op(char *op, int action);
+int	is_valid_number(char *str);
 
 #endif

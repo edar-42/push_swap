@@ -6,7 +6,7 @@
 /*   By: edtintur <edtintur@student.42lehavre.      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 17:47:08 by edtintur          #+#    #+#             */
-/*   Updated: 2026/11/26 19:42:56 by edtintur         ###   ########.fr       */
+/*   Updated: 2026/12/20 17:36:21 by edtintur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,4 +38,16 @@ t_node	*stack_new(int value)
 	new->index = -1;
 	new->next = NULL;
 	return (new);
+}
+
+t_node	*stack_last(t_node *stack)
+{
+	t_node	*tmp;
+
+	tmp = stack;
+	if (!tmp)
+		return (NULL);
+	while (tmp->next)
+		tmp = tmp->next;
+	return (tmp);
 }
